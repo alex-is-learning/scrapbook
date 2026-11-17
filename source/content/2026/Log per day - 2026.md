@@ -4,6 +4,8 @@ date: 2026-03-12
 ---
 - [[source/content/index|Home Page]]
 # November 2026
+- 2026-11-17
+	- [[How to learn and make flashcards (Michael Nielsen's method)]]
 - 2026-11-13
 	- [[Dan Brown on personal vision]]
 - 2026-11-11
