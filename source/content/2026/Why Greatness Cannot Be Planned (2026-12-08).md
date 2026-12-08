@@ -26,6 +26,22 @@ date: 2026-12-08
 	- You can't make a car in [picbreeder](https://picbreeder.net/7338) by explicitly trying to make a car - this is actually a far worse strategy. The person who accidentally made the car did it in like 70 actions and wasn't trying to make a car: they were just following what was interesting to them.[^1]
 # 2. Implications
 - Follow what is interesting and graspable right now for you. Don't try to plan multiple turns ahead. 
+## More implications 
+- (Returning to this after like an hour)
+- (Dictated)
+- All the times in my life or your life where I'm like, "Man, why can't I do this thing? Why can't I do it regularly? Why can't I just care about this thing, etc., etc.?" Like, "Why can't I just write music? I'd like to just be, 'Oh I'm someone who writes music now.'"
+- It just seems like impossible to install that as a habit and it's like, oh, that is a kind of ambitious goal. It's pretty far away to be someone who just organically spends their time writing music.
+- There are stepping stones along the way and maybe you'll never become that but maybe you will. If you will, you'll probably have to collect disparate stepping stones but you just can't guarantee it. You can try for a bit just to realise that you're not there. 
+### Youtube
+- *Required unusual stepping stones, and still requires them if I'm gonna return to it*
+- An ambitious goal in my life was: "Oh I know, I'll make YouTube videos and I'll make a song a day, every day for a year."
+- The first time I tried to make YouTube videos as an adult (at least when I tried to be on camera for the project with me and Simmo), it was really bad. I was very much not ready.
+- Then you get a kind of random ass stepping stone with Kensho, like a meditation experience, which you weren't looking for, and suddenly it makes being on camera way easier. But there's still a lot of missing stepping stones. 
+- I think a bit of an audit here from personal life and stepping stones and times when I've tried to make something happen and it hasn't quite happened. Then later on you try again and it's possible because of stepping stones.
+### Coaching
+- *Required unusual stepping stones*
+- I think a good example here actually is coaching. It's a pretty good one. I did it a bit, did the Effective Altruist Hotel, and maybe I was okay at it but missing various stepping stones. Then surprisingly a stepping stone became having a girlfriend who was amenable to coaching or wanted to do the co-thinking thing to get enough practise.
+- Yeah totally random stepping stone that you wouldn't have thought. "Okay I want to coach and feel confident coaching. Let me get a girlfriend." It's clearly the next thing to do.
 # 3. Connected ideas
 ## Mark Lippman
 - Of course, as I'm reading this because Mark Lippman linked it in meditationbook.page, it clearly connects to his Protocol
