@@ -1,5 +1,8 @@
 {
   "cssTheme": "Pink Topaz",
   "theme": "moonstone",
-  "showRibbon": true
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "list-image-indent-fix"
+  ]
 }

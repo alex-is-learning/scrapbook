@@ -1,0 +1,7 @@
+/* The Pink Topaz theme justifies editor text. Obsidian 1.15 measures a list
+   bullet's width on screen. On a justified list line that starts with a wide
+   image, the space after the bullet stretches to the full line width, so the
+   indent takes the whole line and the image shrinks to 1 pixel. */
+.markdown-source-view.mod-cm6 .HyperMD-list-line:has(> .internal-embed, > .image-embed) {
+  text-align: start;
+}
