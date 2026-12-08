@@ -29,10 +29,19 @@ date: 2026-12-08
 ## Mark Lippman
 - Of course, as I'm reading this because Mark Lippman linked it in meditationbook.page, it clearly connects to his Protocol
 - "Global wayfinding" as a way to interact *right now*, a way to interface with the present moment. Noticing stepping stones, experimenting, etc. 
+- https://meditationbook.page/
+- ![[1796730836972.webp]]
+- https://x.com/meditationstuff/status/2129598286768287868
+- ![[1796730864802.webp]]
+- https://x.com/meditationstuff/status/2129586522605387937
+- ![[1796730888978.webp]]
+- https://x.com/Malcolm_Ocean/status/1574463817177878529
 ## Vince Horn
 - Shaming people: "be this way!", "you're a child!"
 ## Romeo Stevens
 - Re: execution issues with advice
+- ![[1796730876537.webp]]
+- https://x.com/RomeoStevens76/status/2128618099184373925
 # 4. Implications for me?
 - Honestly I think I've mostly lived this way anyway! Consensus-ism innit
 - Really it feels like a big fat endorsement from a reputable source, and more language to make this whole thing more thinkable (stepping stones, novelty search, non-objective search)
