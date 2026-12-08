@@ -8,6 +8,7 @@ date: 2026-12-08
 	2. Skim my annotated pdf to see if there's useful/salient stuff that I forgot 
 	3. Write my own implications. As they'll explore whatever lines of thought that they found most interesting or publishable, whereas I'd rather apply the thesis to my own life etc
 # 1. The thesis
+- *sloppily written because I brain-dumped this into my personal vault rather than taking the time to write it here as if another person might read it*
 - I'm starting to doubt that I need to do this, I think I've really just grokked it by reading it, so I'll be quick
 - Objectives suck! 
 	- At least, they do for Ambitious Goals

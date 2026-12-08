@@ -1,6 +1,8 @@
 ---
 date: 2026-11-13
 ---
+🚨 made by Claude
+
 - [[Log per day - 2026]]
 - How to do it: [[Personal vision — a method (Emmons strivings + Dan Brown)]]
 
