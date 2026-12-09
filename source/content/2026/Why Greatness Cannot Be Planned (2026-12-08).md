@@ -62,6 +62,7 @@ date: 2026-12-08
 - ![[1796730876537.webp]]
 - https://x.com/RomeoStevens76/status/2128618099184373925
 # 4. Implications for me?
+*I should merge this with header 2 idk what i was doing here*
 - Honestly I think I've mostly lived this way anyway! Consensus-ism innit
 - Really it feels like a big fat endorsement from a reputable source, and more language to make this whole thing more thinkable (stepping stones, novelty search, non-objective search)
 - "What is one step away?", "what is within reach?" rather than "what is my Ultimate Objective"

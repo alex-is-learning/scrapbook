@@ -4,6 +4,8 @@ date: 2026-03-12
 ---
 - [[source/content/index|Home Page]]
 # Dec 2026
+- 2026-12-09 
+	- [[Objective-based living and stepping-stone-based living (2026-12-09)]]
 - 2026-12-08
 	- [[Why Greatness Cannot Be Planned (2026-12-08)]]
 # November 2026
