@@ -2,12 +2,13 @@
 date: 2026-12-09
 ---
 - [[Log per day - 2026]]
-
+# 0. Intro
 - Continuing on from [[Why Greatness Cannot Be Planned (2026-12-08)]] yesterday
+	- I'm also now reading the book "[Obliquity: Why Our Goals are Best Achieved Indirectly](https://en.wikipedia.org/wiki/Obliquity_(book))", which is the same thesis but a different angle 😎
 - Thought I'd expand the exploration of like, what has it looked like to live from objectives, vs not
 - Because their whole thesis is "if you use objectives for ambitious goals, they will lead to having worse outcomes, because of deception[^1]"
 - I have a pretty strong intuitive sense that this is right, so let's explore
-# Ok fuck it actually I will explain deception because it's a key point
+## Ok fuck it actually I will explain deception because it's a key point
 - Deception is the thing of, you have an ambitious goal, like "I want to be a youtuber"
 - So you make some progress, but then you stall, maybe you run out of ideas or inspiration or you get low views so you don't feel encouraged enough
 - The idea of deception is that... aiming too explicitly at *the thing*, the objective, can lead to you hitting a wall, and it doesn't feel possible to go in the opposite direction for a bit
@@ -22,6 +23,43 @@ date: 2026-12-09
 - So yeah basically looking at the objective leads to you running into a wall and walking backwards feels Bad so you just kind of Get Stuck
 	- Local minima from gradiant descent → any move will look Bad because it will involve going upwards which is the opposite of the goal (which is to get to the global minima, the lowest point). AKA "things have to get worse before they can get better", which can feel Definitionally Bad / Impossible to Square/Make Peace With, if you're e.g. someone who thinks that Following Aliveness is The Way. (Importance of being able to self-coerce a bit...[^2])
 	- ![[1796832084108.webp]]
+
+## What am I on about? 
+- Well ok I guess my point is that, well I guess I'm setting up the point that the times in my life when I've been living with some Objective in mind are times where I've been Deceived by the objective. Because having the objective blinds you to the fact that...
+	1. Maybe you aren't ready to achieve the objective yet (there's more of the maze to traverse)
+	2. (Same point really but) maybe you're missing prerequisites
+- I think this is another key point from early in the book: objectives are dangerous because they make things feel Doable. They soothe you. "Ahh, now I've set my objective of gaining 100k youtube subscribers, so I'm one step closer!", or even "so now it's a ~guaranteed thing!"
+- And as a pretty optimistic and naive guy, I truly can't count the amount of times I've been like "hey [person], guess what, I'm gonna do x!" or "hey [person], I'm this Type of Guy now!!", only to utterly fail/pivot/whatever
+# 1. Ok so now finally the audit of objective-based fails
+- *And really it's, I failed insofar as I didn't achieve the Ultimate Objective (e.g. to become a youtuber). But I still had a good time, gained stepping stones (a key concept from the book), etc*
+- *Will add more stuff later when I think of it*
+## Becoming a youtuber
+
+## Becoming a Chief Operating Officer
+
+## Learning how to think
+
+## Gaining more twitter followers
+
+## ~Healing my family
+
+## Personal growth (via ~grinding)
+
+# 2. Non-objective-based living
+- A key thesis of the book is that you can discover really great useful "stepping stones", you just can't predict what they'll be ahead of time (because if you turn them into objectives then you run into all the aforementioned issues with objectives)
+- So here are some examples 
+## Getting the best job of my life
+
+## Making my own business & doing ~coaching
+- Essential stepping stone here, as it turned out, what "get a girlfriend". She:
+	1. Gave me a potent reason to make more money (to travel with her, etc)
+	2. Inspired me to be more entrepreneurial (like her)
+	3. Gave me someone to practice ~coaching/co-thinking on, IRL, for ~1 hour a day for ~2 weeks, increasing my confidence in the value of my ~metacognitive skills etc
+## Getting other cool jobs
+- Refract, mental health startup, via DMing the founder on essentially a whim
+- Weave, meditation app, via a friend
+## Personal growth (via obliquity)
+1. Fuckin *kensho*
 
 [^1]: Cba to explain deception right now, get the book it's real good. Or actually just watch the co-author do this lecture → [Ken Stanley's talk on Why Greatness Cannot Be Planned](https://www.youtube.com/watch?v=VDuF4onPmuE)
 
