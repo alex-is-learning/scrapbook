@@ -4,7 +4,7 @@ aliases:
   - Home Page
 permalink: home-page
 ---
-Hi, I'm [Alex](https://www.alexanderlarge.com/)! This is my digital scrapbook - currently at 416,760 words (AKA Infinite Jest x 0.72 or Order of the Phoenix x 1.62).
+Hi, I'm [Alex](https://www.alexanderlarge.com/)! This is my digital scrapbook - currently at 417,539 words (AKA Infinite Jest x 0.72 or Order of the Phoenix x 1.62).
 
 - [[Log per day - 2026]]
 - [[1 Home Page 🏠 (meditation with Roger Thisdell)]]
