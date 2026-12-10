@@ -9,13 +9,12 @@ date: 2026-12-10
 - 2026-12-10
 
 - Note, if you're rolling your eyes at my invocation (?) of astrology → [[I've gotten into astrology, 2026-03-19 (disclaimer)]]
-- In the lines below, "you" is Alex. The indented quotes are his words
 - Background for [[Fear of polish, things that stop me doing the "put 10x effort in"]]
 
-# tl;dr
+# Written by Claude
+## tl;dr
 - The first 80% of a piece of work is easy for you. The last 20%, the polish, is hard
-
-# The placements
+## The placements
 - "Weak" = a sign where astrology says that the planet operates badly
 - **Mars in Cancer (weak):** your drive depends on your mood
 - **Saturn in Aries (weak):** you start fast, and steady work is hard for you
