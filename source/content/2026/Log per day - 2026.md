@@ -10,7 +10,6 @@ date: 2026-03-12
 		- [[Mark Lippman]]
 	- Re: willpower, discipline, doing the Smart thing
 		- [[Fear of polish, things that stop me doing the "put 10x effort in"]]
-		- [[Fear of doing a weekly Substack instead of writing on my scrapbook]]
 	- Misc
 		- [[Things I'm noodling on 2026-12-10]]
 - 2026-12-09 
