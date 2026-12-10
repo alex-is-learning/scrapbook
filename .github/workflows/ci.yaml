@@ -5,6 +5,12 @@ on:
     branches: ["main"]
   workflow_dispatch:
 
+# GitHub Pages refuses a deploy while another deploy is in progress, so a later
+# run waits for the earlier run.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
