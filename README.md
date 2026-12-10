@@ -55,3 +55,14 @@ A bare `date:` with no value counts as undated too — it parses to null, which 
 Two things keep it honest: the `pre-commit` hook stamps notes as they are added, and the deploy job re-runs the stamper from git history before building, so a `--no-verify` commit cannot publish an undated note. `content/2025/` is deliberately left unstamped — its git history only records the bulk import, so any date it produced would be wrong.
 
 Before believing the site is stale, read the word count on the home page. It changes on nearly every commit, so it dates the page you are looking at; GitHub Pages sends `max-age=600` and Quartz is an SPA, so a long-open tab can be many hours behind.
+
+## Gotcha: a failed deploy leaves the site on the old version
+
+Each push builds and publishes the whole site. If the deploy fails, the site stays on the last good version until the next push. To 10 Dec 2026, 9 of the last 100 deploys failed. Eight of the nine had one of two faults:
+
+- GitHub did not list the uploaded site yet (`No artifacts named "github-pages" were found`), or its API timed out. The deploy job now makes a second attempt after one minute.
+- A re-run of a failed run found two artifacts with one name and refused (`Multiple artifacts named "github-pages"`). The artifact name now holds the attempt number, so a re-run works.
+
+A re-run used to publish the commit of its own run. The deploy job now builds the head of `main`, so a re-run cannot publish older notes over newer notes.
+
+To test the retry, run `gh workflow run ci.yaml -f fail_first_deploy=true`. The first deploy step fails, and the second attempt publishes.

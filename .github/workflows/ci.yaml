@@ -4,6 +4,11 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+    inputs:
+      fail_first_deploy:
+        description: "Test the retry: make the first deploy attempt fail"
+        type: boolean
+        default: false
 
 # GitHub Pages refuses a deploy while another deploy is in progress, so a later
 # run waits for the earlier run.
@@ -53,12 +58,15 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
+      # The branch head, not the commit that started the run, so a late deploy
+      # or a re-run cannot publish older notes over newer notes.
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: ${{ github.ref }}
 
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -87,15 +95,31 @@ jobs:
           ls -la public/
         working-directory: ./source
 
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v4
-
+      # A re-run adds a second artifact to the same run. With the attempt
+      # number in the name, the deploy step finds one artifact, not two.
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: ./source/public
           retention-days: 1
 
+      # GitHub sometimes does not list the new artifact yet, or its API times
+      # out, and the deploy step does not retry. The second attempt repairs it.
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ inputs.fail_first_deploy && 'retry-test-no-such-artifact' || format('github-pages-{0}', github.run_attempt) }}
+
+      - name: Wait before the second deploy attempt
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy to GitHub Pages (second attempt)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
