@@ -16,3 +16,6 @@ tags:
 - https://sashachapin.substack.com/p/review-meditation-from-cold-start
 	- ![[1796901884427.webp]]
 
+- QC also wrote a substack about it:
+	- ![[1796912585660.webp]]
+	- https://substack.com/@qchu/p-227113702

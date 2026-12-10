@@ -5,11 +5,14 @@ date: 2026-03-12
 - [[source/content/index|Home Page]]
 # Dec 2026
 - 2026-12-10
-	- [[Fear of polish, things that stop me doing the "put 10x effort in"]]
-	- [[Fear of doing a weekly Substack instead of writing on my scrapbook]]
-	- [[Things I'm noodling on 2026-12-10]]
-	- [[How come I can meditate now??? 2026-12-10]]
-	- [[Mark Lippman]]
+	- Re: meditation:
+		- [[How come I can meditate now??? 2026-12-10]]
+		- [[Mark Lippman]]
+	- Re: willpower, discipline, doing the Smart thing
+		- [[Fear of polish, things that stop me doing the "put 10x effort in"]]
+		- [[Fear of doing a weekly Substack instead of writing on my scrapbook]]
+	- Misc
+		- [[Things I'm noodling on 2026-12-10]]
 - 2026-12-09 
 	- [[Objective-based living and stepping-stone-based living (2026-12-09)]]
 - 2026-12-08

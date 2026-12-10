@@ -3,13 +3,14 @@ date: 2026-12-10
 ---
 Wanna write a bit about
 # My current meditation practice
-- p2 (from meditationbook.page)
+- [[p2]] (from meditationbook.page)
 	- I could jump on the current hype train (QC made a substack post about Mark's book recently)
-- Mark's book in general, p1 and p0 too...
-- Mahamudra vs p2 
+- [[Mark Lippman]]'s book in general, p1 and p0 too...
+- Mahamudra vs p2  ([[Rigdzin]])
 - Finally getting value from meditation / getting a "point" of meditation
 	- You actually can just sit and have insights
 	- What made me disbelieve this
+	- [[How come I can meditate now??? 2026-12-10]]
 # Note to self - try p2 in more places
 - Should try p2 during writing (and working)
 	- Sit back, noodle, mind-wander, incline gently in various directions
