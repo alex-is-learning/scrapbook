@@ -2,6 +2,7 @@
 date: 2026-12-09
 ---
 - [[Log per day - 2026]]
+- WIP
 # 0. Intro
 - Continuing on from [[Why Greatness Cannot Be Planned (2026-12-08)]] yesterday
 	- I'm also now reading the book "[Obliquity: Why Our Goals are Best Achieved Indirectly](https://en.wikipedia.org/wiki/Obliquity_(book))", which is the same thesis but a different angle 😎

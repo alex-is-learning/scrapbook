@@ -1,6 +1,7 @@
 ---
 date: 2026-12-08
 ---
+- Follow-up post is [[Objective-based living and stepping-stone-based living (2026-12-09)]]
 - ![[1796730466052.webp]]
 - I'm like 100 pages into the 207 page PDF and I think I've basically read the whole thesis, and there's an implicit part 2 which is like, exploring the implications in e.g. education
 - I'd rather
@@ -49,6 +50,7 @@ date: 2026-12-08
 - Of course, as I'm reading this because Mark Lippman linked it in meditationbook.page, it clearly connects to his Protocol
 - "Global wayfinding" as a way to interact *right now*, a way to interface with the present moment. Noticing stepping stones, experimenting, etc. 
 - https://meditationbook.page/
+- (Ported the below to [[Mark Lippman on karma-forming forms of meditation]])
 - ![[1796730836972.webp]]
 - https://x.com/meditationstuff/status/2129598286768287868
 - ![[1796730864802.webp]]

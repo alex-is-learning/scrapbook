@@ -8,6 +8,16 @@ date: 2026-12-10
 		- [[Do I finally have the "B" floor to meditate? (2026-02-03)]]
 		- [[Should I meditate regularly? (2025-07-20)]]
 		- [[My meditation journey so far (2025-07-20)]]
+		- [[1 Home Page 🏠 (meditation with Roger Thisdell)]]
+# Here's the summary for myself
+
+> I don't have the energy/desire to write a whole-ass thing, but I don't wanna lose out on the main insight, so here's the summary in one paragraph
+
+**I used to find "meditation" to be grindy, and disconnected from a real "Why". Since doing the Rigdzin Mahamudra retreat and starting doing Mark's p2 method (which is similar to consensus-ism), I've found that "meditation" gives real benefits, including the ability to process/move through stuff in my current experience in a flexible/dynamic/empowering way, to have insights, to mind-wander productively, to relax, to spot "things I'm doing and maybe don't need to do", etc. And also to experience peaceful states where I'm not Problem Solving or Searching For The Answer.**
+
+---
+# Appendix/messy
+- *Kinda abandoned because I cba to explain the whole thing. But some useful links at least!*
 # What do I mean by "I can meditate now"?
 ## What kind of meditation?
 - [[Mark Lippman]]'s [[p2]]
